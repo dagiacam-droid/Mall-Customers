@@ -1,0 +1,21 @@
+﻿Categoría,Prueba,Resultado
+a) Estructural,Los archivos guardados se abren sin errores,OK
+a) Estructural,N° de columnas del dataset limpio = 13,OK
+a) Estructural,N° de columnas del dataset preparado = 18,OK
+a) Estructural,"Encabezados legibles (sin vacíos ni ""Unnamed"")",OK
+a) Estructural,Encabezados sin duplicados (hay columnas autogeneradas por one-hot),OK
+a) Estructural,Formato de los archivos es .csv,OK
+b) Contenido,"N° de registros = 200 (igual al original, sin pérdidas)",OK
+b) Contenido,"Tipos de dato correctos tras guardar y leer (edad, ingreso, gasto, z, marcas)",OK
+b) Contenido,"Rangos válidos (edad 18–100, gasto 1–100, ingreso > 0)",OK
+b) Contenido,Sin identificador original (CustomerID) en los archivos,OK
+b) Contenido,Sin la palabra 'Unknown' en las categorías,OK
+c) Calidad,Sin valores nulos en ninguno de los dos archivos,OK
+c) Calidad,Sin filas duplicadas,OK
+c) Calidad,Código de cliente único y coincide entre ambos archivos,OK
+c) Calidad,Ingreso y gasto idénticos al archivo fuente (valores originales intactos),OK
+c) Calidad,Variables estandarizadas con media ≈ 0 y desviación ≈ 1,OK
+c) Calidad,outlier_ingreso = True si y solo si ingreso > límite IQR,OK
+c) Calidad,genero_masculino coherente con genero,OK
+c) Calidad,Cada cliente tiene exactamente 1 estado civil y 1 nivel educacional (one-hot suma 1),OK
+c) Calidad,Columnas codificadas solo con 0/1,OK

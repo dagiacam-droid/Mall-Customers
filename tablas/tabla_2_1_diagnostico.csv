@@ -1,0 +1,5 @@
+﻿Elemento identificado,Evidencia encontrada,Decisión
+Valores nulos,"isna() = 0 nulos en las 7 columnas. Sin embargo, hay faltantes semánticos: 'Unknown' en Education = 26 (13.0%) y en Marital Status = 15 (7.5%).",No se imputa ni se elimina: se conservan como categoría 'No informado' con una marca (flag).
+Registros duplicados,0 filas duplicadas (con y sin CustomerID). CustomerID es único: True.,Sin acción: no hay duplicados. Se verifica nuevamente en la validación final.
+Inconsistencias de formato,Columna 'Education ' con espacio final,"Se normalizan nombres de columnas, texto y categorías. CustomerID se seudonimiza."
+Valores atípicos (outliers),2 clientes con ingreso 137 k$ (límite superior 132.75),Se conservan (valores plausibles) y se marcan con un flag. El escalado reduce su peso.

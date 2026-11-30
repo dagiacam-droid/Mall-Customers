@@ -1,0 +1,17 @@
+﻿Campo,Nombre original,Tipo,Origen,Descripción,Rango,Faltantes,Notas
+cliente_codigo,CustomerID,str,Derivada (seudónimo),Código seudónimo del cliente (SHA-256 con sal),Texto (200 valores distintos),0% (columna derivada),Reemplaza a CustomerID; la correspondencia está en outputs/restringido/
+genero,Gender,str,Original (normalizada),Género registrado del cliente,2 categorías,0.00% nulos,F/M → Femenino/Masculino; solo caracterización
+edad,Age,int,Original,Edad en años,"[18.00, 70.00]",0.00% nulos,Solo caracterización. No se usa para excluir clientes
+nivel_educacional,Education ,str,Original (normalizada),Nivel educacional declarado,7 categorías,0.00% nulos (13.0% 'Unknown'),"'Unknown' → 'No informado' (conservado, no imputado)"
+estado_civil,Marital Status,str,Original (normalizada),Estado civil declarado,4 categorías,0.00% nulos (7.5% 'Unknown'),"'Unknown' → 'No informado' (conservado, no imputado)"
+ingreso_anual_kusd,Annual Income (k$),int,Original,Ingreso anual en miles de USD,"[15.00, 137.00]",0.00% nulos,Variable de modelado. Ver ingreso_z
+spending_score,Spending Score (1-100),int,Original,Índice de gasto asignado por el centro comercial (1–100),"[1.00, 99.00]",0.00% nulos,Variable de modelado. Ver spending_z
+educ_informada,— (derivada),bool,Derivada (marca),True si la educación venía informada en el archivo original,"{True, False}",0% (columna derivada),Permite excluir los No informado
+estado_civil_informado,— (derivada),bool,Derivada (marca),True si el estado civil venía informado en el archivo original,"{True, False}",0% (columna derivada),Permite excluir los No informado
+outlier_ingreso,— (derivada),bool,Derivada (marca),True si el ingreso supera el límite superior IQR,"{True, False}",0% (columna derivada),Conservados: valores plausibles
+grupo_etario,— (derivada),str,Derivada,"Tramo de edad (18-29, 30-39, 40-49, 50-59, 60+)",5 categorías,0% (columna derivada),Solo para caracterizar
+ingreso_z,— (derivada),float,Derivada (StandardScaler),"ingreso_anual_kusd estandarizado (media 0, desv. 1)","[-1.74, 2.92]",0% (columna derivada),Entra al modelo
+spending_z,— (derivada),float,Derivada (StandardScaler),"spending_score estandarizado (media 0, desv. 1)","[-1.91, 1.89]",0% (columna derivada),Entra al modelo
+genero_masculino,— (derivada),int,Derivada (codificación binaria),"1 si el género es Masculino, 0 si es Femenino","{0, 1}",0% (columna derivada),Solo en dataset preparado; no entra al modelo
+civil_*,— (derivada),int,Derivada (One-Hot),4 columnas binarias generadas a partir de estado_civil,"{0, 1}",0% (columna derivada),Solo en dataset preparado; no entra al modelo
+educ_*,— (derivada),int,Derivada (One-Hot),7 columnas binarias generadas a partir de nivel_educacional,"{0, 1}",0% (columna derivada),Solo en dataset preparado; no entra al modelo

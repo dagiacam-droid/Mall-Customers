@@ -1,0 +1,6 @@
+﻿Aspecto,Descripción
+Cantidad de registros,200 registros (1 fila = 1 cliente).
+Cantidad de variables,7 variables.
+Tipos de datos identificados,"Numéricas enteras: CustomerID, Age, Annual Income (k$), Spending Score (1-100). Categóricas (texto): Gender, Education, Marital Status."
+Variables relevantes para el análisis,"De modelado: Annual Income (k$) y Spending Score (1-100). Descriptivas (solo caracterización): Age, Gender, Education, Marital Status. Identificador: CustomerID (se seudonimiza)."
+Posibles relaciones entre variables,"Por explorar: (a) ingreso vs gasto, para ver si hay grupos de clientes. (b) edad vs gasto. (c) diferencias por género, educación y estado civil. "

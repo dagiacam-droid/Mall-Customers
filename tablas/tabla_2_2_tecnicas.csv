@@ -1,0 +1,7 @@
+﻿Técnica aplicada,Aplicación realizada,Descripción breve
+Imputación,No se imputó (ni numéricas ni categóricas),"Numéricas: 0 nulos, no aplica. Categóricas: 'No informado' se conserva como categoría porque imputar la moda inventaría información y eliminar perdería 19,5 % de los clientes."
+Normalización de formatos,"Nombres de columnas, texto y categorías","Se corrige el espacio final de 'Education ', se aplican strip() y nombres consistentes, 'Unknown' → 'No informado', F/M → Femenino/Masculino."
+Transformación de variables,Estandarización y grupo etario,"ingreso_z y spending_z (media 0, desv. 1) para métodos basados en distancia. grupo_etario en 5 tramos para caracterizar."
+Corrección de inconsistencias,Seudonimización y marcas de calidad,"CustomerID reemplazado por código hash. Flags educ_informada, estado_civil_informado y outlier_ingreso para mantener trazabilidad."
+Codificación de variables,Binaria y one-hot,"genero_masculino (0/1). One-hot de estado civil y educación (variables nominales, no se asigna un orden artificial)."
+Otras,Depuración de outliers,"2 clientes con 137 k$ conservados y marcados (valores plausibles, sensibilidad medida)."

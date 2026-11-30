@@ -1,0 +1,7 @@
+﻿Elemento,Evidencia
+Organización de carpetas y archivos,"Estructura proyecto/ con dato original de solo lectura y outputs/ separado en datos, figuras, tablas y restringido (ver árbol de carpetas)."
+Scripts o notebooks utilizados,"Giacaman_Denisse_Semana_6.ipynb: un único notebook ejecutable de principio a fin, con semilla fija."
+Diccionario de datos,"Diccionario único del dataset final en la sección 3.3 (nombre original, tipo, origen, descripción, rango, % de faltantes y notas por columna), exportado a outputs/02_documentacion/."
+Documentación técnica,"README del dataset (outputs/02_documentacion/), comentarios en el código, justificación de cada decisión en 2.2 y hash SHA-256 del archivo original."
+"Control de versiones, repositorio Git o bitácora de cambios",Log de preprocesamiento automático con registros afectados por paso (outputs/02_documentacion/) y comandos Git con commits por etapa. Repositorio: https://github.com/dagiacam-droid/Mall-Customers.
+Trazabilidad o seguimiento de cambios,"Original intacto (df_raw), cada versión del dataset guardada con su hash, flags de calidad (educ_informada, outlier_ingreso) y tabla ""antes y después""."

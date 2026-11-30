@@ -1,0 +1,14 @@
+﻿Variable,Categoría,n,%
+genero,Femenino,112,56.0
+genero,Masculino,88,44.0
+estado_civil,Married,112,56.0
+estado_civil,Single,61,30.5
+estado_civil,No informado,15,7.5
+estado_civil,Divorced,12,6.0
+nivel_educacional,Graduate,67,33.5
+nivel_educacional,High School,40,20.0
+nivel_educacional,Uneducated,31,15.5
+nivel_educacional,No informado,26,13.0
+nivel_educacional,College,17,8.5
+nivel_educacional,Doctorate,11,5.5
+nivel_educacional,Post-Graduate,8,4.0

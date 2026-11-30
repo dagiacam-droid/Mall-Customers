@@ -1,0 +1,13 @@
+﻿Indicador,ANTES (df_raw),DESPUÉS (df_limpio),PREPARADO (df_prep)
+Filas,200,200,200
+Columnas,7,13,18
+Composición de las columnas,7 originales,"7 (6 originales sin ID + cliente_codigo) + 6 derivadas (educ_informada, estado_civil_informado, outlier_ingreso, grupo_etario, ingreso_z, spending_z)","6 base (cliente_codigo, edad, ingreso_anual_kusd, spending_score, ingreso_z, spending_z) + genero_masculino (1) + civil_* (4) + educ_* (7)"
+Nombre de la columna de educación,'Education ','nivel_educacional',educ_* (7 columnas binarias)
+Nulos (isna),0,0,0
+Filas duplicadas,0,0,0
+Registros 'Unknown' / 'No informado' en educación,26,26,26
+Registros 'Unknown' / 'No informado' en estado civil,15,15,15
+Categorías de género,"F, M","Femenino, Masculino","genero_masculino (0 = Femenino, 1 = Masculino)"
+Identificador directo en la copia de trabajo,CustomerID (1–200),No (código seudónimo),No (código seudónimo)
+Ingreso: media / desv. estándar,60.56 / 26.20,-0.00 / 1.00 (ingreso_z),-0.00 / 1.00 (ingreso_z)
+Spending Score: media / desv. estándar,50.20 / 25.76,-0.00 / 1.00 (spending_z),-0.00 / 1.00 (spending_z)
