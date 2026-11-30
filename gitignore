@@ -1,0 +1,5 @@
+# Datos sensibles: tabla de correspondencia de identificadores
+outputs/restringido/
+# Archivos temporales
+.ipynb_checkpoints/
+__pycache__/
